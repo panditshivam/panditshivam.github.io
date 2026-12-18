@@ -9,7 +9,7 @@
    "tutorial"
   ],
   "d": "2026-12-18",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fibf9f5lq9mslrvhnyqvx.png"
  },
  {
   "s": "dev",
@@ -21,7 +21,7 @@
    "ai"
   ],
   "d": "2026-12-18",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftw0ymxxc94mwg27v8qma.png"
  },
  {
   "s": "dev",
@@ -33,7 +33,7 @@
    "python"
   ],
   "d": "2026-12-18",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3gv1m4sngi0jq59xel4v.png"
  },
  {
   "s": "dev",
@@ -45,7 +45,7 @@
    "python"
   ],
   "d": "2026-12-17",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Firacjezj5or1euquxpeh.png"
  },
  {
   "s": "dev",
@@ -57,7 +57,7 @@
    "architecture"
   ],
   "d": "2026-12-17",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F785rpq7e0zjjto4hhkcp.png"
  },
  {
   "s": "dev",
@@ -69,7 +69,7 @@
    "machinelearning"
   ],
   "d": "2026-12-17",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frjjn2ixte1kbi78hnabr.png"
  },
  {
   "s": "dev",
@@ -81,19 +81,19 @@
    "ai"
   ],
   "d": "2026-12-09",
-  "i": "assets/articles/grpo-flat-reward-groups/reward-contrast.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2Fe22a02335e1d0a9ca431f0de9c9d0fc41be21c5b%2Fassets%2Farticles%2Fgrpo-flat-reward-groups%2Freward-contrast.png"
  },
  {
   "s": "dev",
   "u": "https://dev.to/panditshivam/specter3s-ranking-score-and-corpus-recall-answer-different-questions-19co",
-  "t": "SPECTER3's ranking score and corpus recall answer different questions",
+  "t": "SPECTER3’s ranking score and corpus recall answer different questions",
   "tags": [
    "machinelearning",
    "python",
    "ai"
   ],
   "d": "2026-12-09",
-  "i": "assets/articles/specter3-ranking-retrieval-boundary/candidate-flow.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2Fe22a02335e1d0a9ca431f0de9c9d0fc41be21c5b%2Fassets%2Farticles%2Fspecter3-ranking-retrieval-boundary%2Fcandidate-flow.png"
  },
  {
   "s": "dev",
@@ -105,7 +105,7 @@
    "tutorial"
   ],
   "d": "2026-12-09",
-  "i": "assets/articles/ssh-known-hosts-parser-boundary/parser-boundary.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2Fe22a02335e1d0a9ca431f0de9c9d0fc41be21c5b%2Fassets%2Farticles%2Fssh-known-hosts-parser-boundary%2Fparser-boundary.png"
  },
  {
   "s": "dev",
@@ -117,7 +117,7 @@
    "programming"
   ],
   "d": "2026-12-01",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhhuea2z1gzt4ma5ihrc5.png"
  },
  {
   "s": "dev",
@@ -129,7 +129,7 @@
    "programming"
   ],
   "d": "2026-12-01",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyyu97nd6d67gbr4cvzfx.png"
  },
  {
   "s": "dev",
@@ -141,7 +141,7 @@
    "learning"
   ],
   "d": "2026-12-01",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo8udh4ch98h9bbff4c5s.png"
  },
  {
   "s": "dev",
@@ -153,7 +153,7 @@
    "programming"
   ],
   "d": "2026-11-30",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F03inyjgtlndrg56zsfaf.png"
  },
  {
   "s": "dev",
@@ -165,7 +165,7 @@
    "ai"
   ],
   "d": "2026-11-30",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq5xtxvtzubjjnbmne7db.png"
  },
  {
   "s": "dev",
@@ -177,7 +177,7 @@
    "learning"
   ],
   "d": "2026-11-30",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffbj95skwakaz8rxqjjxo.png"
  },
  {
   "s": "dev",
@@ -189,7 +189,7 @@
    "postgres"
   ],
   "d": "2026-11-29",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz50s46kv7mx3oh4w9ixm.png"
  },
  {
   "s": "dev",
@@ -201,7 +201,7 @@
    "programming"
   ],
   "d": "2026-11-29",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkn64084yoncrx6vbmlpd.png"
  },
  {
   "s": "dev",
@@ -213,7 +213,7 @@
    "sql"
   ],
   "d": "2026-11-29",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxj2uffjpw6t083ahqj41.png"
  },
  {
   "s": "dev",
@@ -225,7 +225,7 @@
    "testing"
   ],
   "d": "2026-11-28",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5edw9vtgplobg5xem6vt.png"
  },
  {
   "s": "dev",
@@ -237,7 +237,7 @@
    "ai"
   ],
   "d": "2026-11-28",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxvhixox74wtj6hzkbdz5.png"
  },
  {
   "s": "dev",
@@ -249,7 +249,7 @@
    "algorithms"
   ],
   "d": "2026-11-28",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fddjy4eijs8rpwiekwmq6.png"
  },
  {
   "s": "dev",
@@ -261,7 +261,7 @@
    "python"
   ],
   "d": "2026-11-27",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq2v8n61qe4orrvyml43f.png"
  },
  {
   "s": "dev",
@@ -273,7 +273,7 @@
    "python"
   ],
   "d": "2026-11-27",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3lx5ml5gp49pxmrowqy4.png"
  },
  {
   "s": "dev",
@@ -285,7 +285,7 @@
    "machinelearning"
   ],
   "d": "2026-11-27",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F76dzqiv4pgmxi4ue9p2a.png"
  },
  {
   "s": "dev",
@@ -297,7 +297,7 @@
    "security"
   ],
   "d": "2026-11-26",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkz1kxbmpwmsfscp5y6ib.png"
  },
  {
   "s": "dev",
@@ -309,7 +309,7 @@
    "python"
   ],
   "d": "2026-11-26",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5pu7ck351v7mjsh2n3r4.png"
  },
  {
   "s": "dev",
@@ -321,7 +321,7 @@
    "testing"
   ],
   "d": "2026-11-26",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1fk1swzly5up7kc089xm.png"
  },
  {
   "s": "dev",
@@ -333,7 +333,7 @@
    "programming"
   ],
   "d": "2026-11-25",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffuxmth0mt9ocrlaijtnd.png"
  },
  {
   "s": "dev",
@@ -345,7 +345,7 @@
    "python"
   ],
   "d": "2026-11-25",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqzy7niu5l57dg6gy47ka.png"
  },
  {
   "s": "dev",
@@ -357,7 +357,7 @@
    "python"
   ],
   "d": "2026-11-25",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjblkq2pie78d13bcsmgq.png"
  },
  {
   "s": "dev",
@@ -369,7 +369,7 @@
    "programming"
   ],
   "d": "2026-11-24",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsiu2doswzkpchbmkpc90.png"
  },
  {
   "s": "dev",
@@ -381,7 +381,7 @@
    "python"
   ],
   "d": "2026-11-24",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm19hhrovxz88oyu14xqr.png"
  },
  {
   "s": "dev",
@@ -393,7 +393,7 @@
    "testing"
   ],
   "d": "2026-11-24",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F24kqfel1mq6ylwgt7q8p.png"
  },
  {
   "s": "dev",
@@ -405,7 +405,7 @@
    "machinelearning"
   ],
   "d": "2026-11-06",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fheounk1gopdsh6qdd1bv.png"
  },
  {
   "s": "dev",
@@ -417,7 +417,7 @@
    "python"
   ],
   "d": "2026-11-06",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwoa31u3pce8om3p56zzc.png"
  },
  {
   "s": "dev",
@@ -429,7 +429,7 @@
    "testing"
   ],
   "d": "2026-11-06",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffp2f1yfoirf38ha30e5u.png"
  },
  {
   "s": "dev",
@@ -441,7 +441,7 @@
    "webdev"
   ],
   "d": "2026-11-05",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqd8q6g4635rq9abm50z8.png"
  },
  {
   "s": "dev",
@@ -453,7 +453,7 @@
    "tutorial"
   ],
   "d": "2026-11-05",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1se4alpcj7osco20xcwb.png"
  },
  {
   "s": "dev",
@@ -465,7 +465,7 @@
    "testing"
   ],
   "d": "2026-11-05",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz0a25etklyepkbxl8pqm.png"
  },
  {
   "s": "dev",
@@ -477,7 +477,7 @@
    "python"
   ],
   "d": "2026-11-04",
-  "i": "assets/articles/statebench-matched-traces/assignment-matrix.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpanditshivam.github.io%2Fassets%2Farticles%2Fstatebench-matched-traces%2Fassignment-matrix.png"
  },
  {
   "s": "dev",
@@ -489,7 +489,7 @@
    "tutorial"
   ],
   "d": "2026-11-04",
-  "i": "assets/articles/restate-coroutine-restart/recovery-lanes.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpanditshivam.github.io%2Fassets%2Farticles%2Frestate-coroutine-restart%2Frecovery-lanes.png"
  },
  {
   "s": "dev",
@@ -501,7 +501,7 @@
    "programming"
   ],
   "d": "2026-11-04",
-  "i": "assets/articles/rustup-manager-update/version-tracks.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpanditshivam.github.io%2Fassets%2Farticles%2Frustup-manager-update%2Fversion-tracks.png"
  },
  {
   "s": "dev",
@@ -513,7 +513,7 @@
    "llm"
   ],
   "d": "2026-11-03",
-  "i": "assets/articles/weight-space-feedback/feedback-loop.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpanditshivam.github.io%2Fassets%2Farticles%2Fweight-space-feedback%2Ffeedback-loop.png"
  },
  {
   "s": "dev",
@@ -525,7 +525,7 @@
    "ai"
   ],
   "d": "2026-11-03",
-  "i": "assets/articles/revenue-metric-grain/order-grain.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpanditshivam.github.io%2Fassets%2Farticles%2Frevenue-metric-grain%2Forder-grain.png"
  },
  {
   "s": "dev",
@@ -537,7 +537,7 @@
    "tutorial"
   ],
   "d": "2026-11-03",
-  "i": "assets/articles/toit-temperature-alarm/alarm-trace.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpanditshivam.github.io%2Fassets%2Farticles%2Ftoit-temperature-alarm%2Falarm-trace.png"
  },
  {
   "s": "dev",
@@ -549,7 +549,7 @@
    "python"
   ],
   "d": "2026-11-02",
-  "i": "assets/articles/agent-success-ledger/success-ledger.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpanditshivam.github.io%2Fassets%2Farticles%2Fagent-success-ledger%2Fsuccess-ledger.png"
  },
  {
   "s": "dev",
@@ -561,7 +561,7 @@
    "debugging"
   ],
   "d": "2026-11-02",
-  "i": "assets/articles/asan-logical-input/input-boundary.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpanditshivam.github.io%2Fassets%2Farticles%2Fasan-logical-input%2Finput-boundary.png"
  },
  {
   "s": "dev",
@@ -573,7 +573,7 @@
    "tutorial"
   ],
   "d": "2026-11-02",
-  "i": "assets/articles/nibnib-file-overhead/round-trip.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpanditshivam.github.io%2Fassets%2Farticles%2Fnibnib-file-overhead%2Fround-trip.png"
  },
  {
   "s": "dev",
@@ -585,7 +585,7 @@
    "webdev"
   ],
   "d": "2026-11-01",
-  "i": "media/hackertube-candidate-pool/candidate-funnel.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2Fe819cc4d030e0a3025d41f39aef63b55cd8aec48%2Fmedia%2Fhackertube-candidate-pool%2Fcandidate-funnel.png"
  },
  {
   "s": "dev",
@@ -597,7 +597,7 @@
    "computerscience"
   ],
   "d": "2026-11-01",
-  "i": "media/boolean-neuron-boundary/input-boundary.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2Fe819cc4d030e0a3025d41f39aef63b55cd8aec48%2Fmedia%2Fboolean-neuron-boundary%2Finput-boundary.png"
  },
  {
   "s": "dev",
@@ -609,7 +609,7 @@
    "testing"
   ],
   "d": "2026-11-01",
-  "i": "media/omnidiff-exit-codes/return-codes.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2Fe819cc4d030e0a3025d41f39aef63b55cd8aec48%2Fmedia%2Fomnidiff-exit-codes%2Freturn-codes.png"
  },
  {
   "s": "dev",
@@ -621,7 +621,7 @@
    "machinelearning"
   ],
   "d": "2026-10-31",
-  "i": "media/granite-switch-release-tag/revision-check.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2Fff797460d536ed0c1c661ddfc3e9ffb513c4c7c9%2Fmedia%2Fgranite-switch-release-tag%2Frevision-check.png"
  },
  {
   "s": "dev",
@@ -633,7 +633,7 @@
    "testing"
   ],
   "d": "2026-10-31",
-  "i": "media/prospero-command-handle/lifecycle.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2Fff797460d536ed0c1c661ddfc3e9ffb513c4c7c9%2Fmedia%2Fprospero-command-handle%2Flifecycle.png"
  },
  {
   "s": "dev",
@@ -645,7 +645,7 @@
    "ai"
   ],
   "d": "2026-10-30",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2ipk3aequywlj8rcwhxj.png"
  },
  {
   "s": "dev",
@@ -657,7 +657,7 @@
    "sql"
   ],
   "d": "2026-10-30",
-  "i": "media/postgres-stale-statistics/states.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftwpgnmfs0zntbgpzklqw.png"
  },
  {
   "s": "dev",
@@ -669,7 +669,7 @@
    "ai"
   ],
   "d": "2026-10-30",
-  "i": "media/science-csv-contract/contract.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7y5t34pgp0yefjdn1t3l.png"
  },
  {
   "s": "dev",
@@ -681,7 +681,7 @@
    "python"
   ],
   "d": "2026-10-30",
-  "i": "media/mistral-two-sparsities/two-axes.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8sx3di44rc27hmg2i96q.png"
  },
  {
   "s": "dev",
@@ -693,7 +693,7 @@
    "javascript"
   ],
   "d": "2026-10-29",
-  "i": "media/ghostlight-archive/ghostlight-game.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fak1w6y0dltuu12hrnkk3.png"
  },
  {
   "s": "dev",
@@ -705,7 +705,7 @@
    "testing"
   ],
   "d": "2026-10-29",
-  "i": "media/mqtt-commit-gap/commit-gap.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsxh9al2f89wpl2lp1qjx.png"
  },
  {
   "s": "dev",
@@ -717,7 +717,7 @@
    "ai"
   ],
   "d": "2026-10-29",
-  "i": "media/nemotron-speaker-metric/speaker-lanes.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs0g0dm50ybrw9n1daj1o.png"
  },
  {
   "s": "dev",
@@ -728,7 +728,7 @@
    "security"
   ],
   "d": "2026-10-28",
-  "i": "assets/articles/trace-canary-storage/figure.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhb1j2euy3v6vb8htzmxp.png"
  },
  {
   "s": "dev",
@@ -739,7 +739,7 @@
    "machinelearning"
   ],
   "d": "2026-10-28",
-  "i": "assets/articles/novelty-judge-flips/figure.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdjvncerejcntwhsjthuz.png"
  },
  {
   "s": "dev",
@@ -750,7 +750,7 @@
    "python"
   ],
   "d": "2026-10-28",
-  "i": "assets/articles/lfm3-kv-budget/figure.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm1y5kvh60xevxcu7459m.png"
  },
  {
   "s": "dev",
@@ -761,7 +761,7 @@
    "ai"
   ],
   "d": "2026-10-27",
-  "i": "assets/articles/vkore-evaluation-boundary/figure.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc0yjjl8znhay9ui5l6lv.png"
  },
  {
   "s": "dev",
@@ -773,7 +773,7 @@
    "ai"
   ],
   "d": "2026-10-27",
-  "i": "assets/articles/decisionformer-confidence-contract/figure.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3gheglcv7xn3ngs8hm8t.png"
  },
  {
   "s": "dev",
@@ -784,7 +784,7 @@
    "python"
   ],
   "d": "2026-10-27",
-  "i": "assets/articles/hf-download-receipt/figure.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftha865xf0wwl175t5cqx.png"
  },
  {
   "s": "dev",
@@ -796,7 +796,7 @@
    "opensource"
   ],
   "d": "2026-10-26",
-  "i": "assets/articles/paperpilot-local-boundary/local-tool-agent-boundary.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnxldl7rhtdheb23wrtng.png"
  },
  {
   "s": "dev",
@@ -808,7 +808,7 @@
    "tutorial"
   ],
   "d": "2026-10-26",
-  "i": "assets/articles/jax-cpu-gradient-mesh/gradient-reduction.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp1hdjaxa81nx4gqpdmr4.png"
  },
  {
   "s": "dev",
@@ -820,7 +820,7 @@
    "python"
   ],
   "d": "2026-10-26",
-  "i": "assets/articles/router-collapse-audit/coverage-and-concentration.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftys0ob433v6eejpykbsn.png"
  },
  {
   "s": "dev",
@@ -832,7 +832,7 @@
    "research"
   ],
   "d": "2026-10-25",
-  "i": "assets/articles/litpivot-metric-drift/same-score-different-evidence.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqhaf1brq9le9e0qsat9k.png"
  },
  {
   "s": "dev",
@@ -844,7 +844,7 @@
    "security"
   ],
   "d": "2026-10-25",
-  "i": "assets/articles/proof-scope-overflow/guard-domain.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsn808cg6ov8v5cxy1j3q.png"
  },
  {
   "s": "dev",
@@ -856,7 +856,7 @@
    "opensource"
   ],
   "d": "2026-10-25",
-  "i": "assets/articles/openspec-update-preview/preview-before-replacement.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpxt34j23qajvh9m05kye.png"
  },
  {
   "s": "dev",
@@ -868,7 +868,7 @@
    "ai"
   ],
   "d": "2026-10-24",
-  "i": "assets/articles/mundo-state-before-pixels/mass-ambiguity.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs3augylmuvy1c34dhsy2.png"
  },
  {
   "s": "dev",
@@ -880,7 +880,7 @@
    "machinelearning"
   ],
   "d": "2026-10-24",
-  "i": "assets/articles/kimi-moe-memory/weight-payload.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flh03eo1a9wf9594svmi2.png"
  },
  {
   "s": "dev",
@@ -892,7 +892,7 @@
    "tutorial"
   ],
   "d": "2026-10-24",
-  "i": "assets/articles/mcp-task-recovery/retry-acceptance.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs0bo38acvptkg460tw76.png"
  },
  {
   "s": "dev",
@@ -903,7 +903,7 @@
    "ai"
   ],
   "d": "2026-10-23",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7ejft1ifxzdss242tluh.png"
  },
  {
   "s": "dev",
@@ -915,7 +915,7 @@
    "architecture"
   ],
   "d": "2026-10-23",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2f1s7tsliftgdvlaigib.png"
  },
  {
   "s": "dev",
@@ -927,7 +927,7 @@
    "tutorial"
   ],
   "d": "2026-10-23",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faa0dvfydonkw3kxlyztc.png"
  },
  {
   "s": "dev",
@@ -937,7 +937,7 @@
    "rust"
   ],
   "d": "2026-10-22",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwi3erql6dyuy53a1hph1.png"
  },
  {
   "s": "dev",
@@ -948,7 +948,7 @@
    "javascript"
   ],
   "d": "2026-10-22",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdq0sma7vg6u0sf7mkyvx.png"
  },
  {
   "s": "dev",
@@ -959,7 +959,7 @@
    "news"
   ],
   "d": "2026-10-22",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fej6dhhcn556h428pe7pk.png"
  },
  {
   "s": "dev",
@@ -971,7 +971,7 @@
    "ai"
   ],
   "d": "2026-10-21",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnbdoiadm2edh3hnjz2ez.png"
  },
  {
   "s": "dev",
@@ -983,7 +983,7 @@
    "machinelearning"
   ],
   "d": "2026-10-21",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs7taxlhdu3pjngo9ub5i.png"
  },
  {
   "s": "dev",
@@ -995,7 +995,7 @@
    "tutorial"
   ],
   "d": "2026-10-21",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F189c9a2qvsz29rpd7ubc.png"
  },
  {
   "s": "dev",
@@ -1007,7 +1007,7 @@
    "testing"
   ],
   "d": "2026-10-20",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhcsaw6n5g0dzgd62oywy.png"
  },
  {
   "s": "dev",
@@ -1019,7 +1019,7 @@
    "asyncio"
   ],
   "d": "2026-10-20",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa5h9b4yhpy5ey03up4y6.png"
  },
  {
   "s": "dev",
@@ -1031,7 +1031,7 @@
    "opensource"
   ],
   "d": "2026-10-20",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fase3jexvkk2se38dn3en.png"
  },
  {
   "s": "dev",
@@ -1043,7 +1043,7 @@
    "sqlite"
   ],
   "d": "2026-10-20",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi7zm5kkmevwd2paqmh97.png"
  },
  {
   "s": "dev",
@@ -1055,7 +1055,7 @@
    "programming"
   ],
   "d": "2026-10-20",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9347uaj8ceqq2zj3zz7c.png"
  },
  {
   "s": "dev",
@@ -1067,7 +1067,7 @@
    "programming"
   ],
   "d": "2026-10-20",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjyj17k8gxfoo9aldtag1.png"
  },
  {
   "s": "dev",
@@ -1079,7 +1079,7 @@
    "programming"
   ],
   "d": "2026-10-20",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsm7a36ps3acrcxadtvkr.png"
  },
  {
   "s": "dev",
@@ -1091,7 +1091,7 @@
    "math"
   ],
   "d": "2026-10-19",
-  "i": "assets/log-likelihood/weights.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6urls0ipqpz2c0s18nlm.png"
  },
  {
   "s": "dev",
@@ -1103,7 +1103,7 @@
    "python"
   ],
   "d": "2026-10-18",
-  "i": "assets/cookie-jar-ab-testing/fisher-tails.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffg4h8cpwqwkte12u21bn.png"
  },
  {
   "s": "dev",
@@ -1115,7 +1115,7 @@
    "statistics"
   ],
   "d": "2026-10-18",
-  "i": "assets/hypergeometric-support/probability-support.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcyawfp1f4uhy1s75a84m.png"
  },
  {
   "s": "dev",
@@ -1125,7 +1125,7 @@
    "machinelearning"
   ],
   "d": "2026-10-17",
-  "i": "assets/openjev-inspection/accuracy-and-errors.png"
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3h7u9w8bau36djj6y7wo.png"
  },
  {
   "s": "dev",
@@ -1137,7 +1137,7 @@
    "python"
   ],
   "d": "2026-10-17",
-  "i": ""
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faf6u6blg8fdvyrbr07df.png"
  },
  {
   "s": "medium",
