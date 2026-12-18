@@ -10,6 +10,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
 
 USER = "panditshivam"
@@ -57,6 +58,32 @@ def local_image(cover):
     return cover if cover.startswith("https://") else ""
 
 
+IMG_MD = re.compile(r"!\[[^\]]*\]\(\s*<?(https://[^\s)>]+)")
+IMG_HTML = re.compile(r"<img[^>]+src=[\"'](https://[^\"']+)")
+
+
+def first_body_image(article):
+    """First image inside the post body; fetches the full article when needed."""
+    body = article.get("body_markdown")
+    if body is None and article.get("id"):
+        url = f"https://dev.to/api/articles/{article['id']}"
+        req = urllib.request.Request(url, headers={"User-Agent": "portfolio-writing-feed", "Accept": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                body = json.load(r).get("body_markdown") or ""
+        except OSError:
+            body = ""
+        time.sleep(0.3)  # stay polite to the public API
+    hits = [m for rx in (IMG_MD, IMG_HTML) for m in rx.finditer(body or "")]
+    return min(hits, key=lambda m: m.start()).group(1) if hits else ""
+
+
+def card_image(article):
+    """Cover image, else the social image, else the first image in the post."""
+    return (local_image(article.get("cover_image")) or local_image(article.get("social_image"))
+            or local_image(first_body_image(article)))
+
+
 def build(articles, medium):
     twins = {}
     for m in medium:
@@ -68,7 +95,7 @@ def build(articles, medium):
         if isinstance(tags, str):
             tags = [t.strip() for t in tags.split(",") if t.strip()]
         twin = twins.get(norm(a["title"])) or twins.get(slug_key(a["url"]))
-        img = local_image(a.get("cover_image"))
+        img = card_image(a)
         if twin:
             used.add(twin["u"])
             if not img and twin.get("i"):
