@@ -1,0 +1,1166 @@
+[
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/opencode-moved-to-rune-keep-its-web-ui-cache-headers-intact-lgc",
+  "t": "OpenCode moved to Rune. Keep its Web UI cache headers intact.",
+  "tags": [
+   "webdev",
+   "python",
+   "tutorial"
+  ],
+  "d": "2026-12-18",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/why-molmo-3-splits-an-image-location-into-base-256-digits-4l2j",
+  "t": "Why Molmo 3 splits an image location into base-256 digits",
+  "tags": [
+   "machinelearning",
+   "python",
+   "ai"
+  ],
+  "d": "2026-12-18",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/mistral-5-nano-has-67b-active-parameters-what-needs-to-fit-in-memory-1ji9",
+  "t": "Mistral 5 Nano has 6.7B active parameters. What needs to fit in memory?",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "python"
+  ],
+  "d": "2026-12-18",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/a-build-cache-can-only-reuse-the-pieces-it-can-see-4gcj",
+  "t": "A build cache can only reuse the pieces it can see",
+  "tags": [
+   "programming",
+   "devops",
+   "python"
+  ],
+  "d": "2026-12-17",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/gemini-live-duplex-1-makes-the-playback-queue-part-of-the-conversation-22ef",
+  "t": "Gemini Live Duplex 1 makes the playback queue part of the conversation",
+  "tags": [
+   "ai",
+   "python",
+   "architecture"
+  ],
+  "d": "2026-12-17",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/tokenizers-v1-editing-the-configuration-does-not-update-the-encoder-553d",
+  "t": "Tokenizers v1: editing the configuration does not update the encoder",
+  "tags": [
+   "python",
+   "tutorial",
+   "machinelearning"
+  ],
+  "d": "2026-12-17",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/your-grpo-batch-can-be-busy-and-still-have-no-reward-contrast-5d4k",
+  "t": "Your GRPO batch can be busy and still have no reward contrast",
+  "tags": [
+   "machinelearning",
+   "python",
+   "ai"
+  ],
+  "d": "2026-12-09",
+  "i": "assets/articles/grpo-flat-reward-groups/reward-contrast.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/specter3s-ranking-score-and-corpus-recall-answer-different-questions-19co",
+  "t": "SPECTER3's ranking score and corpus recall answer different questions",
+  "tags": [
+   "machinelearning",
+   "python",
+   "ai"
+  ],
+  "d": "2026-12-09",
+  "i": "assets/articles/specter3-ranking-retrieval-boundary/candidate-flow.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/before-copying-new-ssh-host-keys-check-what-your-client-can-parse-2425",
+  "t": "Before copying new SSH host keys, check what your client can parse",
+  "tags": [
+   "security",
+   "devops",
+   "tutorial"
+  ],
+  "d": "2026-12-09",
+  "i": "assets/articles/ssh-known-hosts-parser-boundary/parser-boundary.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/nvdriver-has-two-version-settings-for-a-reason-329j",
+  "t": "nvdriver has two version settings for a reason",
+  "tags": [
+   "rust",
+   "opensource",
+   "programming"
+  ],
+  "d": "2026-12-01",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/your-http-parser-must-give-the-body-its-bytes-back-5eip",
+  "t": "Your HTTP parser must give the body its bytes back",
+  "tags": [
+   "python",
+   "testing",
+   "programming"
+  ],
+  "d": "2026-12-01",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/averaging-multimodal-queries-needs-a-zero-vector-rule-2npj",
+  "t": "Averaging multimodal queries needs a zero-vector rule",
+  "tags": [
+   "machinelearning",
+   "python",
+   "learning"
+  ],
+  "d": "2026-12-01",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/the-cursor-moved-why-did-the-terminal-view-stay-still-1b4b",
+  "t": "The cursor moved. Why did the terminal view stay still?",
+  "tags": [
+   "javascript",
+   "testing",
+   "programming"
+  ],
+  "d": "2026-11-30",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/passing-code-can-still-contain-a-broken-explanation-fi8",
+  "t": "Passing code can still contain a broken explanation",
+  "tags": [
+   "testing",
+   "python",
+   "ai"
+  ],
+  "d": "2026-11-30",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/conflicting-chess-labels-are-a-target-design-decision-1820",
+  "t": "Conflicting chess labels are a target-design decision",
+  "tags": [
+   "machinelearning",
+   "python",
+   "learning"
+  ],
+  "d": "2026-11-30",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/peat-gives-settings-changes-their-own-rollout-56oh",
+  "t": "Peat gives settings changes their own rollout",
+  "tags": [
+   "kubernetes",
+   "devops",
+   "postgres"
+  ],
+  "d": "2026-11-29",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/int8-inference-needs-an-order-of-operations-4bcc",
+  "t": "INT8 inference needs an order of operations",
+  "tags": [
+   "machinelearning",
+   "python",
+   "programming"
+  ],
+  "d": "2026-11-29",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/when-lower-makes-a-sqlite-search-miss-its-own-text-5g4d",
+  "t": "When LOWER makes a SQLite search miss its own text",
+  "tags": [
+   "database",
+   "python",
+   "sql"
+  ],
+  "d": "2026-11-29",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/before-adding-another-iterator-bound-check-the-compiler-version-4oin",
+  "t": "Before adding another Iterator bound, check the compiler version",
+  "tags": [
+   "rust",
+   "programming",
+   "testing"
+  ],
+  "d": "2026-11-28",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/build-the-public-graph-from-allowed-fields-1d3n",
+  "t": "Build the public graph from allowed fields",
+  "tags": [
+   "privacy",
+   "python",
+   "ai"
+  ],
+  "d": "2026-11-28",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/a-cheap-database-branch-still-needs-an-isolation-rule-4bn6",
+  "t": "A cheap database branch still needs an isolation rule",
+  "tags": [
+   "database",
+   "python",
+   "algorithms"
+  ],
+  "d": "2026-11-28",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/a-shared-swarm-reward-cannot-tell-you-who-helped-1b5m",
+  "t": "A shared swarm reward cannot tell you who helped",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "python"
+  ],
+  "d": "2026-11-27",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/what-does-a-parse-throughput-number-actually-include-122e",
+  "t": "What does a Parse throughput number actually include?",
+  "tags": [
+   "ai",
+   "performance",
+   "python"
+  ],
+  "d": "2026-11-27",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/two-token-rates-two-different-winners-2kle",
+  "t": "Two token rates, two different winners",
+  "tags": [
+   "ai",
+   "performance",
+   "machinelearning"
+  ],
+  "d": "2026-11-27",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/a-correct-research-answer-can-come-from-the-wrong-files-49bm",
+  "t": "A correct research answer can come from the wrong files",
+  "tags": [
+   "ai",
+   "python",
+   "security"
+  ],
+  "d": "2026-11-26",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/speculative-decoding-changes-how-many-experts-touch-memory-4eik",
+  "t": "Speculative decoding changes how many experts touch memory",
+  "tags": [
+   "machinelearning",
+   "ai",
+   "python"
+  ],
+  "d": "2026-11-26",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/your-voice-agent-found-passages-did-it-find-the-right-ones-29k7",
+  "t": "Your voice agent found passages. Did it find the right ones?",
+  "tags": [
+   "ai",
+   "python",
+   "testing"
+  ],
+  "d": "2026-11-26",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/before-a-rust-rewrite-stop-adding-cumulative-profile-times-4h2b",
+  "t": "Before a Rust rewrite, stop adding cumulative profile times",
+  "tags": [
+   "python",
+   "performance",
+   "programming"
+  ],
+  "d": "2026-11-25",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/microducks-controller-has-two-clocks-keep-both-in-the-logs-oan",
+  "t": "Microduck's controller has two clocks. Keep both in the logs.",
+  "tags": [
+   "robotics",
+   "machinelearning",
+   "python"
+  ],
+  "d": "2026-11-25",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/bonsai-25-count-the-packing-bits-before-you-budget-memory-9l1",
+  "t": "Bonsai 2.5: count the packing bits before you budget memory",
+  "tags": [
+   "machinelearning",
+   "ai",
+   "python"
+  ],
+  "d": "2026-11-25",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/gpui-has-a-new-repo-check-the-package-source-before-switching-22f6",
+  "t": "GPUI has a new repo. Check the package source before switching.",
+  "tags": [
+   "rust",
+   "opensource",
+   "programming"
+  ],
+  "d": "2026-11-24",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/a-point-tracker-can-get-the-coordinates-right-and-still-lose-jaccard-51h",
+  "t": "A point tracker can get the coordinates right and still lose Jaccard",
+  "tags": [
+   "machinelearning",
+   "programming",
+   "python"
+  ],
+  "d": "2026-11-24",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/test-the-grader-before-you-trust-the-agent-score-3pp",
+  "t": "Test the grader before you trust the agent score",
+  "tags": [
+   "ai",
+   "python",
+   "testing"
+  ],
+  "d": "2026-11-24",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/when-a-robot-misses-the-stack-which-model-needs-fixing-59i4",
+  "t": "When a robot misses the stack, which model needs fixing?",
+  "tags": [
+   "ai",
+   "robotics",
+   "machinelearning"
+  ],
+  "d": "2026-11-06",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/two-speech-models-can-tie-overall-and-serve-different-audiences-337o",
+  "t": "Two speech models can tie overall and serve different audiences",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "python"
+  ],
+  "d": "2026-11-06",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/widening-an-unleash-rollout-should-keep-the-people-already-in-2e0l",
+  "t": "Widening an Unleash rollout should keep the people already in",
+  "tags": [
+   "javascript",
+   "tutorial",
+   "testing"
+  ],
+  "d": "2026-11-06",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/the-lemmings-demo-makes-each-line-of-text-a-platform-n97",
+  "t": "The Lemmings demo makes each line of text a platform",
+  "tags": [
+   "javascript",
+   "css",
+   "webdev"
+  ],
+  "d": "2026-11-05",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/my-first-phonon-wav-with-the-model-and-language-pinned-49g6",
+  "t": "My first Phonon WAV, with the model and language pinned",
+  "tags": [
+   "ai",
+   "python",
+   "tutorial"
+  ],
+  "d": "2026-11-05",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/go-json-v2-when-an-empty-patch-stops-being-empty-564m",
+  "t": "Go JSON v2: when an empty patch stops being empty",
+  "tags": [
+   "go",
+   "json",
+   "testing"
+  ],
+  "d": "2026-11-05",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/statebenchs-matched-traces-make-a-better-reading-test-m8c",
+  "t": "StateBench’s matched traces make a better reading test",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "python"
+  ],
+  "d": "2026-11-04",
+  "i": "assets/articles/statebench-matched-traces/assignment-matrix.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/two-coroutines-one-journal-a-restate-restart-demo-46fp",
+  "t": "Two coroutines, one journal: a Restate restart demo",
+  "tags": [
+   "typescript",
+   "javascript",
+   "tutorial"
+  ],
+  "d": "2026-11-04",
+  "i": "assets/articles/restate-coroutine-restart/recovery-lanes.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/updating-rustup-1293-while-keeping-the-compiler-fixed-3p5n",
+  "t": "Updating Rustup 1.29.3 while keeping the compiler fixed",
+  "tags": [
+   "rust",
+   "tutorial",
+   "programming"
+  ],
+  "d": "2026-11-04",
+  "i": "assets/articles/rustup-manager-update/version-tracks.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/what-counts-as-feedback-in-weight-space-programming-5gc4",
+  "t": "What counts as feedback in weight-space programming?",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "llm"
+  ],
+  "d": "2026-11-03",
+  "i": "assets/articles/weight-space-feedback/feedback-loop.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/defining-revenue-for-an-sql-agent-one-row-at-a-time-a4h",
+  "t": "Defining revenue for an SQL agent, one row at a time",
+  "tags": [
+   "sql",
+   "database",
+   "ai"
+  ],
+  "d": "2026-11-03",
+  "i": "assets/articles/revenue-metric-grain/order-grain.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/a-small-temperature-alarm-in-toit-20-41fk",
+  "t": "A small temperature alarm in Toit 2.0",
+  "tags": [
+   "programming",
+   "iot",
+   "tutorial"
+  ],
+  "d": "2026-11-03",
+  "i": "assets/articles/toit-temperature-alarm/alarm-trace.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/the-smaller-token-bill-can-buy-fewer-working-builds-13h1",
+  "t": "The smaller token bill can buy fewer working builds",
+  "tags": [
+   "ai",
+   "testing",
+   "python"
+  ],
+  "d": "2026-11-02",
+  "i": "assets/articles/agent-success-ledger/success-ledger.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/my-parser-read-past-the-input-addresssanitizer-stayed-quiet-4mbi",
+  "t": "My parser read past the input. AddressSanitizer stayed quiet.",
+  "tags": [
+   "c",
+   "testing",
+   "debugging"
+  ],
+  "d": "2026-11-02",
+  "i": "assets/articles/asan-logical-input/input-boundary.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/nibnib-says-4bpp-the-file-still-has-a-header-56e4",
+  "t": "Nibnib says 4bpp. The file still has a header.",
+  "tags": [
+   "rust",
+   "programming",
+   "tutorial"
+  ],
+  "d": "2026-11-02",
+  "i": "assets/articles/nibnib-file-overhead/round-trip.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/hackertubes-biggest-recommendation-choice-happens-before-the-feed-nk8",
+  "t": "HackerTube’s biggest recommendation choice happens before the feed",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "webdev"
+  ],
+  "d": "2026-11-01",
+  "i": "media/hackertube-candidate-pool/candidate-funnel.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/boolean-neurons-work-the-input-boundary-is-where-it-gets-interesting-37d0",
+  "t": "Boolean neurons work. The input boundary is where it gets interesting.",
+  "tags": [
+   "machinelearning",
+   "python",
+   "computerscience"
+  ],
+  "d": "2026-11-01",
+  "i": "media/boolean-neuron-boundary/input-boundary.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/omnidiff-in-scripts-a-changed-file-can-still-exit-successfully-1502",
+  "t": "OmniDiff in scripts: a changed file can still exit successfully",
+  "tags": [
+   "git",
+   "rust",
+   "testing"
+  ],
+  "d": "2026-11-01",
+  "i": "media/omnidiff-exit-codes/return-codes.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/granite-switch-411-check-the-release-tag-before-loading-weights-18g",
+  "t": "Granite Switch 4.1.1: check the release tag before loading weights",
+  "tags": [
+   "ai",
+   "python",
+   "machinelearning"
+  ],
+  "d": "2026-10-31",
+  "i": "media/granite-switch-release-tag/revision-check.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/prosperos-useful-timeout-trick-keep-the-command-return-a-handle-5ac3",
+  "t": "Prospero’s useful timeout trick: keep the command, return a handle",
+  "tags": [
+   "ai",
+   "programming",
+   "testing"
+  ],
+  "d": "2026-10-31",
+  "i": "media/prospero-command-handle/lifecycle.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/i-made-a-graveyard-for-deleted-code-one-of-the-ghosts-wasnt-dead-11i1",
+  "t": "I made a graveyard for deleted code. One of the ghosts wasn’t dead.",
+  "tags": [
+   "devchallenge",
+   "hf26challenge",
+   "ai"
+  ],
+  "d": "2026-10-30",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/i-changed-the-rows-postgresqls-statistics-still-remembered-them-4k38",
+  "t": "I changed the rows. PostgreSQL's statistics still remembered them.",
+  "tags": [
+   "postgres",
+   "database",
+   "sql"
+  ],
+  "d": "2026-10-30",
+  "i": "media/postgres-stale-statistics/states.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/a-climate-csv-can-parse-perfectly-and-still-mean-the-wrong-thing-2cdb",
+  "t": "A climate CSV can parse perfectly and still mean the wrong thing",
+  "tags": [
+   "python",
+   "datascience",
+   "ai"
+  ],
+  "d": "2026-10-30",
+  "i": "media/science-csv-contract/contract.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/mistral-large-4-makes-two-different-sparse-choices-40ce",
+  "t": "Mistral Large 4 makes two different sparse choices",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "python"
+  ],
+  "d": "2026-10-30",
+  "i": "media/mistral-two-sparsities/two-axes.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/ghostlight-archive-follow-a-thought-through-a-haunted-house-4dl0",
+  "t": "Ghostlight Archive: three lost memories, one very stubborn ghost",
+  "tags": [
+   "devchallenge",
+   "hf26challenge",
+   "javascript"
+  ],
+  "d": "2026-10-29",
+  "i": "media/ghostlight-archive/ghostlight-game.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/mqtt-delivered-the-message-did-the-database-commit-4n34",
+  "t": "MQTT delivered the message. Did the database commit?",
+  "tags": [
+   "mqtt",
+   "python",
+   "testing"
+  ],
+  "d": "2026-10-29",
+  "i": "media/mqtt-commit-gap/commit-gap.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/the-words-can-be-right-while-the-meeting-is-wrong-3c98",
+  "t": "The words can be right while the meeting is wrong",
+  "tags": [
+   "python",
+   "machinelearning",
+   "ai"
+  ],
+  "d": "2026-10-29",
+  "i": "media/nemotron-speaker-metric/speaker-lanes.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/your-trace-ui-can-hide-a-secret-that-sqlite-still-stores-2kho",
+  "t": "Your trace UI can hide a secret that SQLite still stores",
+  "tags": [
+   "python",
+   "security"
+  ],
+  "d": "2026-10-28",
+  "i": "assets/articles/trace-canary-storage/figure.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/before-trusting-a-novelty-judge-count-the-verdicts-that-move-5752",
+  "t": "Before trusting a novelty judge, count the verdicts that move",
+  "tags": [
+   "python",
+   "machinelearning"
+  ],
+  "d": "2026-10-28",
+  "i": "assets/articles/novelty-judge-flips/figure.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/lfm3s-small-backbone-still-has-a-growing-kv-cache-14g1",
+  "t": "LFM3’s small backbone still has a growing KV cache",
+  "tags": [
+   "huggingface",
+   "python"
+  ],
+  "d": "2026-10-28",
+  "i": "assets/articles/lfm3-kv-budget/figure.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/what-the-vkore-npu-release-lets-you-check-3abo",
+  "t": "What the VKORE NPU release lets you check",
+  "tags": [
+   "machinelearning",
+   "ai"
+  ],
+  "d": "2026-10-27",
+  "i": "assets/articles/vkore-evaluation-boundary/figure.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/decisionformer-has-two-confidence-fields-check-which-one-you-are-thresholding-58go",
+  "t": "DecisionFormer has two confidence fields. Check which one you are thresholding.",
+  "tags": [
+   "machinelearning",
+   "python",
+   "ai"
+  ],
+  "d": "2026-10-27",
+  "i": "assets/articles/decisionformer-confidence-contract/figure.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/a-hugging-face-download-should-leave-a-receipt-28h5",
+  "t": "A Hugging Face download should leave a receipt",
+  "tags": [
+   "huggingface",
+   "python"
+  ],
+  "d": "2026-10-27",
+  "i": "assets/articles/hf-download-receipt/figure.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/paperpilot-runs-locally-your-agent-still-has-a-data-boundary-51b9",
+  "t": "PaperPilot runs locally. Your agent still has a data boundary.",
+  "tags": [
+   "ai",
+   "privacy",
+   "opensource"
+  ],
+  "d": "2026-10-26",
+  "i": "assets/articles/paperpilot-local-boundary/local-tool-agent-boundary.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/sixteen-jax-devices-on-a-cpu-and-one-gradient-bug-worth-finding-25f6",
+  "t": "Sixteen JAX devices on a CPU, and one gradient bug worth finding",
+  "tags": [
+   "python",
+   "machinelearning",
+   "tutorial"
+  ],
+  "d": "2026-10-26",
+  "i": "assets/articles/jax-cpu-gradient-mesh/gradient-reduction.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/the-first-llm-router-metric-i-check-is-the-missing-row-count-2c6m",
+  "t": "The first LLM router metric I check is the missing-row count",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "python"
+  ],
+  "d": "2026-10-26",
+  "i": "assets/articles/router-collapse-audit/coverage-and-concentration.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/litpivot-makes-a-quiet-research-bug-visible-the-metric-can-outlive-the-idea-51ck",
+  "t": "LitPivot makes a quiet research bug visible: the metric can outlive the idea",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "research"
+  ],
+  "d": "2026-10-25",
+  "i": "assets/articles/litpivot-metric-drift/same-score-different-evidence.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/claude-can-write-the-proof-you-still-have-to-choose-the-theorem-300a",
+  "t": "Claude can write the proof. You still have to choose the theorem.",
+  "tags": [
+   "python",
+   "ai",
+   "security"
+  ],
+  "d": "2026-10-25",
+  "i": "assets/articles/proof-scope-overflow/guard-domain.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/the-openspec-update-i-want-first-is-the-one-that-writes-nothing-4ejo",
+  "t": "The OpenSpec update I want first is the one that writes nothing",
+  "tags": [
+   "ai",
+   "tutorial",
+   "opensource"
+  ],
+  "d": "2026-10-25",
+  "i": "assets/articles/openspec-update-preview/preview-before-replacement.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/mundo-puts-a-simulator-inside-the-world-model-heres-what-to-inspect-3lbe",
+  "t": "Mundo puts a simulator inside the world model. Here’s what to inspect.",
+  "tags": [
+   "simulation",
+   "python",
+   "ai"
+  ],
+  "d": "2026-10-24",
+  "i": "assets/articles/mundo-state-before-pixels/mass-ambiguity.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/kimi-k31-pro-104b-active-parameters-still-carry-a-28t-backpack-ah6",
+  "t": "Kimi K3.1 Pro: 104B active parameters still carry a 2.8T backpack",
+  "tags": [
+   "python",
+   "ai",
+   "machinelearning"
+  ],
+  "d": "2026-10-24",
+  "i": "assets/articles/kimi-moe-memory/weight-payload.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/mcp-tasks-the-retry-bug-hiding-behind-a-successful-job-1hnh",
+  "t": "MCP Tasks: the retry bug hiding behind a successful job",
+  "tags": [
+   "mcp",
+   "python",
+   "tutorial"
+  ],
+  "d": "2026-10-24",
+  "i": "assets/articles/mcp-task-recovery/retry-acceptance.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/thinkingboxs-2020-column-is-useful-it-still-isnt-a-reliability-guarantee-53pg",
+  "t": "ThinkingBox’s 20/20 column is useful. It still isn’t a reliability guarantee.",
+  "tags": [
+   "machinelearning",
+   "ai"
+  ],
+  "d": "2026-10-23",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/openshells-default-policy-is-only-the-start-of-the-access-story-2bjh",
+  "t": "OpenShell’s default policy is only the start of the access story",
+  "tags": [
+   "ai",
+   "security",
+   "architecture"
+  ],
+  "d": "2026-10-23",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/bun-has-a-formatter-now-start-with-the-command-that-writes-nothing-1120",
+  "t": "Bun has a formatter now. Start with the command that writes nothing.",
+  "tags": [
+   "bunjs",
+   "javascript",
+   "tutorial"
+  ],
+  "d": "2026-10-23",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/before-copying-googles-rust-rules-read-the-scope-labels-3lm5",
+  "t": "Before copying Google's Rust rules, read the scope labels",
+  "tags": [
+   "rust"
+  ],
+  "d": "2026-10-22",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/typescript-71-can-check-an-import-attribute-and-still-miss-a-missing-file-53f1",
+  "t": "TypeScript 7.1 can check an import attribute and still miss a missing file",
+  "tags": [
+   "typescript",
+   "javascript"
+  ],
+  "d": "2026-10-22",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/claude-duet-makes-should-i-interrupt-you-a-product-feature-438d",
+  "t": "Claude Duet makes “should I interrupt you?” a product feature",
+  "tags": [
+   "ai",
+   "news"
+  ],
+  "d": "2026-10-22",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/sloth-inbox-let-a-tiny-open-model-sort-the-notes-you-keep-avoiding-5h5i",
+  "t": "Sloth Inbox: let a tiny open model sort the notes you keep avoiding",
+  "tags": [
+   "devchallenge",
+   "hf26challenge",
+   "ai"
+  ],
+  "d": "2026-10-21",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/deepinfer-is-open-here-is-where-the-engine-stops-3kfg",
+  "t": "DeepInfer is open. Here is where the engine stops.",
+  "tags": [
+   "ai",
+   "opensource",
+   "machinelearning"
+  ],
+  "d": "2026-10-21",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/try-tsrs-without-replacing-your-typescript-build-4mcl",
+  "t": "Try tsrs without replacing your TypeScript build",
+  "tags": [
+   "typescript",
+   "rust",
+   "tutorial"
+  ],
+  "d": "2026-10-21",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/gpt-vs-deepseek-vs-gemini-argon-one-ball-three-animations-2bef",
+  "t": "GPT vs DeepSeek vs Gemini Argon: one ball, three animations",
+  "tags": [
+   "ai",
+   "javascript",
+   "testing"
+  ],
+  "d": "2026-10-20",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/10x-faster-generation-14x-faster-workflow-a-python-lab-3l0i",
+  "t": "10x faster generation, 1.4x faster workflow: a Python lab",
+  "tags": [
+   "python",
+   "performance",
+   "asyncio"
+  ],
+  "d": "2026-10-20",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/deepseek-flash-1017-skips-jinja-read-its-prompts-with-python-hab",
+  "t": "DeepSeek Flash 1017 skips Jinja. Read its prompts with Python",
+  "tags": [
+   "ai",
+   "python",
+   "opensource"
+  ],
+  "d": "2026-10-20",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/free-minimax-zero-api-keys-build-a-read-only-sql-report-app-1bj7",
+  "t": "Free MiniMax, zero API keys: build a read-only SQL report app",
+  "tags": [
+   "ai",
+   "python",
+   "sqlite"
+  ],
+  "d": "2026-10-20",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/mercury-3-is-fast-your-agent-still-has-to-wait-for-its-tools-116i",
+  "t": "Mercury 3 is fast. Your agent still has to wait for its tools.",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "programming"
+  ],
+  "d": "2026-10-20",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/deepseek-flash-1017-check-the-alias-the-harness-and-the-checkpoint-1h7k",
+  "t": "DeepSeek Flash 1017: check the alias, the harness and the checkpoint",
+  "tags": [
+   "ai",
+   "opensource",
+   "programming"
+  ],
+  "d": "2026-10-20",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/minimax-m31-flash-is-space-bunny-heres-what-you-can-actually-use-iog",
+  "t": "MiniMax M3.1 Flash is Space Bunny. Here’s what you can actually use.",
+  "tags": [
+   "ai",
+   "news",
+   "programming"
+  ],
+  "d": "2026-10-20",
+  "i": ""
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/python-returned-zero-the-coin-model-still-assigned-a-positive-probability-4i9o",
+  "t": "Python returned zero. The coin model still assigned a positive probability.",
+  "tags": [
+   "python",
+   "statistics",
+   "math"
+  ],
+  "d": "2026-10-19",
+  "i": "assets/log-likelihood/weights.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/the-cookie-jar-behind-ab-testing-fishers-test-to-churn-2981",
+  "t": "The cookie jar behind A/B testing: Fisher’s test to churn",
+  "tags": [
+   "statistics",
+   "datascience",
+   "python"
+  ],
+  "d": "2026-10-18",
+  "i": "assets/cookie-jar-ab-testing/fisher-tails.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/probabilities-can-sum-to-one-and-still-describe-the-wrong-experiment-1dl",
+  "t": "Probabilities can sum to one and still describe the wrong experiment",
+  "tags": [
+   "python",
+   "scipy",
+   "statistics"
+  ],
+  "d": "2026-10-18",
+  "i": "assets/hypergeometric-support/probability-support.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/openjev-vs-openai-decisions-fewer-missed-defects-more-false-alarms-4b9a",
+  "t": "OpenJev vs OpenAI Decisions: fewer missed defects, more false alarms",
+  "tags": [
+   "machinelearning"
+  ],
+  "d": "2026-10-17",
+  "i": "assets/openjev-inspection/accuracy-and-errors.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/openjev-and-keyword-rules-tied-on-18-issues-the-labels-needed-a-closer-look-an",
+  "t": "OpenJev on text and images: a tie, then a scoring surprise",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "python"
+  ],
+  "d": "2026-10-17",
+  "i": ""
+ },
+ {
+  "s": "medium",
+  "u": "https://medium.com/kritrimlabs-ai/navigating-the-abundance-of-llm-content-a-comprehensive-guide-af41c1224531",
+  "t": "Navigating the Abundance of LLM Content",
+  "k": "GENERATIVE AI / PERSPECTIVES",
+  "d": "",
+  "i": ""
+ },
+ {
+  "s": "medium",
+  "u": "https://panditshivam.medium.com/animatediff-revolutionize-text-to-image-generation-and-animation-33d74920cc11",
+  "t": "AnimateDiff: Text-to-Image Generation and Animation",
+  "k": "CREATIVE AI / EXPLORATION",
+  "d": "",
+  "i": ""
+ },
+ {
+  "s": "medium",
+  "u": "https://medium.com/kritrimlabs-ai/why-is-everyone-talking-about-large-language-models-llms-422d140fafa6",
+  "t": "Why Is Everyone Talking About Large Language Models?",
+  "k": "MACHINE LEARNING / EXPLAINED",
+  "d": "",
+  "i": ""
+ }
+]

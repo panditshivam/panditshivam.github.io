@@ -1,0 +1,176 @@
+[
+ {
+  "u": "https://panditshivam.medium.com/mistral-large-4-makes-two-different-sparse-choices-c7964853c41d",
+  "t": "Mistral Large 4 makes two different sparse choices",
+  "k": "Model architecture / two selection axes",
+  "i": "media/mistral-two-sparsities/two-axes.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/a-climate-csv-can-parse-perfectly-and-still-mean-the-wrong-thing-a663183a03d6",
+  "t": "A climate CSV can parse perfectly and still mean the wrong thing",
+  "k": "Python / scientific data contracts",
+  "i": "media/science-csv-contract/contract.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/i-changed-the-rows-postgresqls-statistics-still-remembered-them-ed21f9388b5c",
+  "t": "I changed the rows. PostgreSQL's statistics still remembered them.",
+  "k": "PostgreSQL / stale planner statistics",
+  "i": "media/postgres-stale-statistics/states.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/ghostlight-archive-follow-a-thought-through-a-haunted-house-2d2567210ce2",
+  "t": "Ghostlight Archive: follow a thought through a haunted house",
+  "k": "Browser AI / a playable haunted archive",
+  "i": "media/ghostlight-archive/ghostlight-game.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/the-words-can-be-right-while-the-meeting-is-wrong-45dd72f31b54",
+  "t": "The words can be right while the meeting is wrong",
+  "k": "Speech / speaker-attributed errors",
+  "i": "media/nemotron-speaker-metric/speaker-lanes.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/mqtt-delivered-the-message-did-the-database-commit-b23316931ce9",
+  "t": "MQTT delivered the message. Did the database commit?",
+  "k": "MQTT / crash recovery",
+  "i": "media/mqtt-commit-gap/commit-gap.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/lfm3s-small-backbone-still-has-a-growing-kv-cache-5cb500b70237",
+  "t": "LFM3’s small backbone still has a growing KV cache",
+  "k": "LFM3 / context memory",
+  "i": "assets/articles/lfm3-kv-budget/figure.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/before-trusting-a-novelty-judge-count-the-verdicts-that-move-1ad5a53ce4b3",
+  "t": "Before trusting a novelty judge, count the verdicts that move",
+  "k": "Novelty judges / paired evaluation",
+  "i": "assets/articles/novelty-judge-flips/figure.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/your-trace-ui-can-hide-a-secret-that-sqlite-still-stores-fc03e7c5d919",
+  "t": "Your trace UI can hide a secret that SQLite still stores",
+  "k": "Agent traces / canary regression",
+  "i": "assets/articles/trace-canary-storage/figure.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/a-hugging-face-download-should-leave-a-receipt-e2afd42cedef",
+  "t": "A Hugging Face download should leave a receipt",
+  "k": "Hugging Face / reproducible downloads",
+  "i": "assets/articles/hf-download-receipt/figure.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/decisionformer-has-two-confidence-fields-check-which-one-you-are-thresholding-4afc538189e8",
+  "t": "DecisionFormer has two confidence fields. Check which one you are thresholding.",
+  "k": "Decision models / confidence contracts",
+  "i": "assets/articles/decisionformer-confidence-contract/figure.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/what-the-vkore-npu-release-lets-you-check-f704bab96922",
+  "t": "What the VKORE NPU release lets you check",
+  "k": "NPU training / reproducibility",
+  "i": "assets/articles/vkore-evaluation-boundary/figure.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/the-first-llm-router-metric-i-check-is-the-missing-row-count-7a9eb72aaacb",
+  "t": "The first LLM router metric I check is the missing-row count",
+  "k": "AI evaluation / decision logs",
+  "i": "assets/articles/router-collapse-audit/coverage-and-concentration.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/sixteen-jax-devices-on-a-cpu-and-one-gradient-bug-worth-finding-a7df944acfbf",
+  "t": "Sixteen JAX devices on a CPU, and one gradient bug worth finding",
+  "k": "JAX / gradient correctness",
+  "i": "assets/articles/jax-cpu-gradient-mesh/gradient-reduction.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/paperpilot-runs-locally-your-agent-still-has-a-data-boundary-1eff29fe768b",
+  "t": "PaperPilot runs locally. Your agent still has a data boundary.",
+  "k": "Local tools / agent data flow",
+  "i": "assets/articles/paperpilot-local-boundary/local-tool-agent-boundary.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/the-openspec-update-i-want-first-is-the-one-that-writes-nothing-468f10cc9448",
+  "t": "The OpenSpec update I want first is the one that writes nothing",
+  "k": "DEVELOPER TOOLS / CHANGE REVIEW",
+  "i": "assets/articles/openspec-update-preview/preview-before-replacement.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/claude-can-write-the-proof-you-still-have-to-choose-the-theorem-c697de4a8298",
+  "t": "Claude can write the proof. You still have to choose the theorem.",
+  "k": "FORMAL METHODS / MACHINE ARITHMETIC",
+  "i": "assets/articles/proof-scope-overflow/guard-domain.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/litpivot-makes-a-quiet-research-bug-visible-the-metric-can-outlive-the-idea-666f1a94151d",
+  "t": "LitPivot makes a quiet research bug visible: the metric can outlive the idea",
+  "k": "RESEARCH / EVALUATION",
+  "i": "assets/articles/litpivot-metric-drift/same-score-different-evidence.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/mcp-tasks-the-retry-bug-hiding-behind-a-successful-job-c91ca5da7eae",
+  "t": "MCP Tasks: the retry bug hiding behind a successful job",
+  "k": "MCP / RELIABLE RETRIES",
+  "i": "assets/articles/mcp-task-recovery/retry-acceptance.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/kimi-k3-1-pro-104b-active-parameters-still-carry-a-2-8t-backpack-0b4da5cd2284",
+  "t": "Kimi K3.1 Pro: 104B active parameters still carry a 2.8T backpack",
+  "k": "MIXTURE OF EXPERTS / MEMORY",
+  "i": "assets/articles/kimi-moe-memory/weight-payload.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/mundo-puts-a-simulator-inside-the-world-model-heres-what-to-inspect-d5884c270431",
+  "t": "Mundo puts a simulator inside the world model. Here’s what to inspect.",
+  "k": "WORLD MODELS / SIMULATION",
+  "i": "assets/articles/mundo-state-before-pixels/mass-ambiguity.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/python-returned-zero-the-coin-model-still-assigned-a-positive-probability-77c123388450",
+  "t": "When a positive probability becomes zero",
+  "k": "PROBABILITY / NUMERICAL METHODS",
+  "i": "assets/log-likelihood/weights.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/the-cookie-jar-behind-a-b-testing-fishers-test-to-churn-14cf24a235f6",
+  "t": "The cookie jar behind A/B testing: Fisher’s test to churn",
+  "k": "A/B TESTING / STATISTICS",
+  "i": "assets/cookie-jar-ab-testing/fisher-tails.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/probabilities-can-sum-to-one-and-still-describe-the-wrong-experiment-d41c9724458d",
+  "t": "Probabilities can sum to one and still describe the wrong experiment",
+  "k": "PROBABILITY / EXACT COUNTS",
+  "i": "assets/hypergeometric-support/probability-support.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/openjev-vs-openai-decisions-fewer-missed-defects-more-false-alarms-3f5db8485b77",
+  "t": "OpenJev vs OpenAI Decisions: fewer missed defects, more false alarms",
+  "k": "COMPUTER VISION / EXPERIMENT",
+  "i": "assets/openjev-inspection/accuracy-and-errors.png"
+ },
+ {
+  "u": "https://panditshivam.medium.com/openjev-and-keyword-rules-tied-on-18-issues-the-labels-needed-a-closer-look-6c7c14dca6bb",
+  "t": "OpenJev on text and images: a tie, then a scoring surprise",
+  "k": "OPENJEV / EXPLORATION",
+  "i": ""
+ },
+ {
+  "u": "https://medium.com/kritrimlabs-ai/navigating-the-abundance-of-llm-content-a-comprehensive-guide-af41c1224531",
+  "t": "Navigating the Abundance of LLM Content",
+  "k": "GENERATIVE AI / PERSPECTIVES",
+  "i": ""
+ },
+ {
+  "u": "https://panditshivam.medium.com/animatediff-revolutionize-text-to-image-generation-and-animation-33d74920cc11",
+  "t": "AnimateDiff: Text-to-Image Generation and Animation",
+  "k": "CREATIVE AI / EXPLORATION",
+  "i": ""
+ },
+ {
+  "u": "https://medium.com/kritrimlabs-ai/why-is-everyone-talking-about-large-language-models-llms-422d140fafa6",
+  "t": "Why Is Everyone Talking About Large Language Models?",
+  "k": "MACHINE LEARNING / EXPLAINED",
+  "i": ""
+ }
+]
