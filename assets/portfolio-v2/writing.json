@@ -1,6 +1,78 @@
 [
  {
   "s": "dev",
+  "u": "https://dev.to/panditshivam/pythons-gzip-decoder-reached-eof-where-did-the-rest-of-my-manuals-go-2oe5",
+  "t": "Python’s gzip decoder reached EOF. Where did the rest of my manuals go?",
+  "tags": [
+   "python",
+   "debugging",
+   "tutorial"
+  ],
+  "d": "2026-12-24",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F73386b74c2097fe57eba21f210302fdaa9617903%2Fassets%2Farticles%2Fgzip-manual-bundle%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/who-gets-counted-twice-in-a-hacker-news-sentiment-chart-4elj",
+  "t": "Who gets counted twice in a Hacker News sentiment chart?",
+  "tags": [
+   "datascience",
+   "ai",
+   "analytics"
+  ],
+  "d": "2026-12-24",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F73386b74c2097fe57eba21f210302fdaa9617903%2Fassets%2Farticles%2Fhn-commenter-weight%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/how-i-turned-a-paged-out-pdf-into-a-reading-list-4g41",
+  "t": "How I turned a Paged Out! PDF into a reading list",
+  "tags": [
+   "python",
+   "tutorial",
+   "productivity"
+  ],
+  "d": "2026-12-24",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F73386b74c2097fe57eba21f210302fdaa9617903%2Fassets%2Farticles%2Fpaged-out-link-index%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/why-id-label-the-source-of-a-rust-metadata-size-b5p",
+  "t": "Why I’d label the source of a Rust metadata size",
+  "tags": [
+   "rust",
+   "tooling",
+   "programming"
+  ],
+  "d": "2026-12-23",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F7967c1f122b22d3d7ddab5e4cb587a7d9a336f09%2Fassets%2Farticles%2Frust-library-metadata-member%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/the-macbook-neo-display-check-id-make-before-installing-aurora-linux-1lpo",
+  "t": "The MacBook Neo display check I’d make before installing Aurora Linux",
+  "tags": [
+   "linux",
+   "hardware",
+   "opensource"
+  ],
+  "d": "2026-12-23",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F7967c1f122b22d3d7ddab5e4cb587a7d9a336f09%2Fassets%2Farticles%2Faurora-neo-external-display%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/boschs-local-heat-pump-api-has-more-reads-wheres-the-thermostat-4o9",
+  "t": "Bosch’s local heat pump API has more reads. Where’s the thermostat?",
+  "tags": [
+   "api",
+   "smarthome",
+   "programming"
+  ],
+  "d": "2026-12-23",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F7967c1f122b22d3d7ddab5e4cb587a7d9a336f09%2Fassets%2Farticles%2Fbosch-heat-pump-operation-diff%2Fcover.png"
+ },
+ {
+  "s": "dev",
   "u": "https://dev.to/panditshivam/opencode-moved-to-rune-keep-its-web-ui-cache-headers-intact-lgc",
   "t": "OpenCode moved to Rune. Keep its Web UI cache headers intact.",
   "tags": [
