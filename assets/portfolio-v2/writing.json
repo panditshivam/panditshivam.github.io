@@ -1,6 +1,42 @@
 [
  {
   "s": "dev",
+  "u": "https://dev.to/panditshivam/was-it-still-christmas-eve-when-that-dev-post-went-live-g0i",
+  "t": "Was it still Christmas Eve when that DEV post went live?",
+  "tags": [
+   "python",
+   "programming",
+   "webdev"
+  ],
+  "d": "2026-12-25",
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fro448o6ry6jc9n8ggab9.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/a-clean-sqlite-retry-hid-397-missing-files-550l",
+  "t": "A clean SQLite retry hid 397 missing files",
+  "tags": [
+   "sqlite",
+   "python",
+   "database"
+  ],
+  "d": "2026-12-25",
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft3ukwdtijl50d6gf38v4.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/why-my-open-file-still-had-the-old-json-after-a-save-2dih",
+  "t": "Why my open file still had the old JSON after a save",
+  "tags": [
+   "python",
+   "debugging",
+   "programming"
+  ],
+  "d": "2026-12-25",
+  "i": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz23yyrt377v51wwb6lne.png"
+ },
+ {
+  "s": "dev",
   "u": "https://dev.to/panditshivam/pythons-gzip-decoder-reached-eof-where-did-the-rest-of-my-manuals-go-2oe5",
   "t": "Python’s gzip decoder reached EOF. Where did the rest of my manuals go?",
   "tags": [
