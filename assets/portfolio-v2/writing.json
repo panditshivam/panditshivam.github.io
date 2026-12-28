@@ -1,6 +1,114 @@
 [
  {
   "s": "dev",
+  "u": "https://dev.to/panditshivam/what-sits-between-skip-to-content-and-the-content-on-pythonorg-nao",
+  "t": "What sits between “Skip to content” and the content on Python.org?",
+  "tags": [
+   "accessibility",
+   "html",
+   "webdev"
+  ],
+  "d": "2026-12-28",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F482f6c0ab30080020649fbf3eab3680a765c9e5d%2Fassets%2Farticles%2Fpython-skip-link-span%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/the-line-i-wanted-sqlite-to-lose-was-below-scan-29pb",
+  "t": "The line I wanted SQLite to lose was below SCAN",
+  "tags": [
+   "sqlite",
+   "sql",
+   "database"
+  ],
+  "d": "2026-12-28",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F482f6c0ab30080020649fbf3eab3680a765c9e5d%2Fassets%2Farticles%2Fsqlite-tag-sort-plan%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/how-long-is-a-pop-it-depends-which-ffprobe-field-you-read-gdi",
+  "t": "How long is a pop? It depends which FFprobe field you read",
+  "tags": [
+   "ffmpeg",
+   "audio",
+   "programming"
+  ],
+  "d": "2026-12-28",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F482f6c0ab30080020649fbf3eab3680a765c9e5d%2Fassets%2Farticles%2Fffprobe-pop-sample-clock%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/no-comments-yet-is-a-perfectly-good-answer-36am",
+  "t": "No comments yet is a perfectly good answer",
+  "tags": [
+   "javascript",
+   "webdev",
+   "debugging"
+  ],
+  "d": "2026-12-27",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F18650f65a3370c47d5903e5b00eb8769f899db64%2Fassets%2Farticles%2Fhn-zero-comment-label%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/my-link-checker-logged-2243-ms-of-work-in-631-ms-lam",
+  "t": "My link checker logged 2,243 ms of work in 631 ms",
+  "tags": [
+   "python",
+   "concurrency",
+   "performance"
+  ],
+  "d": "2026-12-27",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F18650f65a3370c47d5903e5b00eb8769f899db64%2Fassets%2Farticles%2Fparallel-doc-link-check%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/the-headline-got-longer-on-the-way-to-javascript-2pfo",
+  "t": "The headline got longer on the way to JavaScript",
+  "tags": [
+   "javascript",
+   "python",
+   "unicode"
+  ],
+  "d": "2026-12-27",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F18650f65a3370c47d5903e5b00eb8769f899db64%2Fassets%2Farticles%2Fdev-title-count-units%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/would-your-http-quiz-accept-unprocessable-entity-4lbl",
+  "t": "Would your HTTP quiz accept “Unprocessable Entity”?",
+  "tags": [
+   "webdev",
+   "node",
+   "python"
+  ],
+  "d": "2026-12-26",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F96c5686d96f54a8ba699c32310d5f657750f998c%2Fassets%2Farticles%2Fhttp-reason-phrase-grading%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/my-jq-check-printed-false-and-still-passed-4fc4",
+  "t": "My jq check printed false and still passed",
+  "tags": [
+   "devops",
+   "testing",
+   "bash"
+  ],
+  "d": "2026-12-26",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F96c5686d96f54a8ba699c32310d5f657750f998c%2Fassets%2Farticles%2Fjq-last-cover-check%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/the-plugin-manifest-was-right-there-why-couldnt-python-find-it-2mpk",
+  "t": "The plugin manifest was right there. Why couldn't Python find it?",
+  "tags": [
+   "python",
+   "opensource",
+   "tooling"
+  ],
+  "d": "2026-12-26",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F96c5686d96f54a8ba699c32310d5f657750f998c%2Fassets%2Farticles%2Fplugin-zip-member-names%2Fcover.png"
+ },
+ {
+  "s": "dev",
   "u": "https://dev.to/panditshivam/was-it-still-christmas-eve-when-that-dev-post-went-live-g0i",
   "t": "Was it still Christmas Eve when that DEV post went live?",
   "tags": [
