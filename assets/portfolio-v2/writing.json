@@ -1,6 +1,138 @@
 [
  {
   "s": "dev",
+  "u": "https://dev.to/panditshivam/i-took-the-titles-out-of-a-reading-list-to-sort-it-141n",
+  "t": "I took the titles out of a reading list to sort it",
+  "tags": [
+   "python",
+   "json",
+   "sqlite"
+  ],
+  "d": "2026-12-30",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2Fd453591216a79020a6eed0dcf0f5f3107deb62e8%2Fassets%2Farticles%2Ffeed-field-budget%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/why-my-node-file-loader-missed-a-directory-error-b2a",
+  "t": "Why my Node file loader missed a directory error",
+  "tags": [
+   "javascript",
+   "node",
+   "beginners"
+  ],
+  "d": "2026-12-30",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2Fd453591216a79020a6eed0dcf0f5f3107deb62e8%2Fassets%2Farticles%2Fnode-read-catch%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/what-to-include-in-a-pillow-jpeg-bug-report-m2g",
+  "t": "What to include in a Pillow JPEG bug report",
+  "tags": [
+   "python",
+   "debugging",
+   "photography"
+  ],
+  "d": "2026-12-29",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F679e9c901b3920c6fb02a449d29df78a7aa74df5%2Fassets%2Farticles%2Fpillow-jpeg-decoder-receipt%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/why-id-keep-yanked-serde-versions-in-a-dependency-report-1eb5",
+  "t": "Why I’d keep yanked Serde versions in a dependency report",
+  "tags": [
+   "rust",
+   "programming",
+   "opensource"
+  ],
+  "d": "2026-12-29",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F679e9c901b3920c6fb02a449d29df78a7aa74df5%2Fassets%2Farticles%2Fserde-yanked-index-history%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/immich-already-has-a-cache-mount-why-add-another-51mp",
+  "t": "Immich already has a /cache mount. Why add another?",
+  "tags": [
+   "docker",
+   "selfhosted",
+   "devops"
+  ],
+  "d": "2026-12-29",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F679e9c901b3920c6fb02a449d29df78a7aa74df5%2Fassets%2Farticles%2Fimmich-cache-mount-owners%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/a-dev-reading-list-can-have-fewer-stories-than-links-5fi9",
+  "t": "A DEV reading list can have fewer stories than links",
+  "tags": [
+   "python",
+   "webdev",
+   "api"
+  ],
+  "d": "2026-12-29",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2Fc3b9303031289ac6022dba8b4c21d8fa3529d924%2Fassets%2Farticles%2Fdev-feed-matching-markdown%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/the-olympus-sp320-shows-up-on-both-sides-of-darktables-release-notes-27h9",
+  "t": "The Olympus SP320 shows up on both sides of darktable’s release notes",
+  "tags": [
+   "photography",
+   "opensource",
+   "darktable"
+  ],
+  "d": "2026-12-29",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2Fc3b9303031289ac6022dba8b4c21d8fa3529d924%2Fassets%2Farticles%2Fdarktable-camera-list-overlap%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/can-your-ci-checkout-see-the-commits-git-blame-should-skip-1hc5",
+  "t": "Can your CI checkout see the commits Git blame should skip?",
+  "tags": [
+   "git",
+   "devops",
+   "debugging"
+  ],
+  "d": "2026-12-29",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2Fc3b9303031289ac6022dba8b4c21d8fa3529d924%2Fassets%2Farticles%2Fgit-blame-shallow-history%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/the-part-of-javascript-that-didnt-fit-in-its-own-label-3d8p",
+  "t": "The part of javascript that didn’t fit in its own label",
+  "tags": [
+   "python",
+   "typography",
+   "design"
+  ],
+  "d": "2026-12-29",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F22112b98fc7b2bef17df087ccf9924e60824143d%2Fassets%2Farticles%2Fitalic-tag-crop%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/a-small-c-check-for-the-libpng-your-program-actually-uses-c13",
+  "t": "A small C++ check for the libpng your program actually uses",
+  "tags": [
+   "cpp",
+   "tutorial",
+   "programming"
+  ],
+  "d": "2026-12-29",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F22112b98fc7b2bef17df087ccf9924e60824143d%2Fassets%2Farticles%2Flibpng-cover-reader%2Fcover.png"
+ },
+ {
+  "s": "dev",
+  "u": "https://dev.to/panditshivam/what-does-a-green-grep-check-actually-cover-39pj",
+  "t": "What does a green grep check actually cover?",
+  "tags": [
+   "cli",
+   "python",
+   "testing"
+  ],
+  "d": "2026-12-29",
+  "i": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F22112b98fc7b2bef17df087ccf9924e60824143d%2Fassets%2Farticles%2Fgrep-batch-exit%2Fcover.png"
+ },
+ {
+  "s": "dev",
   "u": "https://dev.to/panditshivam/what-sits-between-skip-to-content-and-the-content-on-pythonorg-nao",
   "t": "What sits between “Skip to content” and the content on Python.org?",
   "tags": [
